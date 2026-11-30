@@ -203,7 +203,6 @@
       "block_order": [
         "text_gjxd3r"
       ],
-      "disabled": true,
       "name": "t:sections.scrolling_content.name",
       "settings": {
         "color_scheme": "scheme-7",
@@ -269,6 +268,7 @@
         "mobile_media_aspect_ratio": "1/1",
         "add_media_spacing": false,
         "autoplay_video": true,
+        "media_link": "",
         "primary_video": "shopify://files/videos/IMG_9281.mov",
         "secondary_media_width": 60,
         "secondary_media_mobile_width": 60,
