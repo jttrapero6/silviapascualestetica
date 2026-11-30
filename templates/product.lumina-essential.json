@@ -203,7 +203,6 @@
       "block_order": [
         "text_j3mTzD"
       ],
-      "disabled": true,
       "name": "t:sections.scrolling_content.name",
       "settings": {
         "color_scheme": "scheme-7",
@@ -270,6 +269,7 @@
         "add_media_spacing": false,
         "autoplay_video": true,
         "primary_image": "shopify://shop_images/385B6263-EAE6-48F3-85ED-1E72EE91685F.png",
+        "media_link": "",
         "secondary_media_width": 60,
         "secondary_media_mobile_width": 60,
         "show_secondary_media_on_mobile": true,
